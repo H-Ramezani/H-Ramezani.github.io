@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal website of H. Ramezani">
-    <title>H. Ramezani | Personal Website</title>
+    <meta name="description" content="Personal website of Helia Ramezani Amin">
+    <title>Helia Ramezani Amin | Personal Website</title>
     <style>
         * { box-sizing: border-box; }
         body {
@@ -18,11 +18,13 @@
             font-family: "Segoe UI", Arial, sans-serif;
         }
         main {
+            width: 100%;
             max-width: 720px;
             padding: 44px;
             border: 1px solid #334155;
             border-radius: 24px;
             background: #1e293b;
+            box-shadow: 0 24px 70px #02061766;
         }
         .label {
             color: #38bdf8;
@@ -32,9 +34,10 @@
             text-transform: uppercase;
         }
         h1 { font-size: clamp(2.2rem, 7vw, 3.5rem); }
-        p { color: #cbd5e1; line-height: 1.8; }
+        p { color: #cbd5e1; line-height: 1.8; font-size: 1.05rem; }
         .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
         a {
+            display: inline-block;
             padding: 12px 18px;
             border-radius: 10px;
             background: #38bdf8;
@@ -43,6 +46,7 @@
             text-decoration: none;
         }
         a.secondary { background: transparent; border: 1px solid #64748b; color: #e2e8f0; }
+        a:hover { opacity: .82; }
         footer { margin-top: 36px; color: #94a3b8; font-size: .85rem; }
         @media (max-width: 520px) { main { padding: 26px; } }
     </style>
@@ -50,17 +54,19 @@
 <body>
     <main>
         <span class="label">Personal Website</span>
-        <h1>H. Ramezani</h1>
+        <h1>Helia Ramezani Amin</h1>
         <p>
-            I'm learning backend development with Python and building
-            projects with APIs, databases, and web technologies.
-            This website is a place to share my work and learning journey.
+            I’m a Computer Engineering student continuously developing my
+            skills and knowledge in the field. I’m particularly interested
+            in Artificial Intelligence and Software Development, and I’m
+            always eager to learn new technologies and explore new ideas.
         </p>
         <div class="links">
             <a href="https://github.com/H-Ramezani" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
             <a class="secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
         </div>
-        <footer>Built with HTML and CSS.</footer>
+        <footer>Personal Portfolio</footer>
     </main>
 </body>
 </html>
+
